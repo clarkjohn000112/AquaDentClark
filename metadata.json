@@ -1,0 +1,7 @@
+{
+  "name": "DentalAI Scheduler",
+  "description": "A smart dental hospital appointment booking system featuring an AI voice assistant powered by Gemini Live API and Google Calendar integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
